@@ -1,0 +1,11 @@
+debug/databaseworker.o
+debug/importdialog.o
+debug/main.o
+debug/mainwindow.o
+debug/recordeditdialog.o
+debug/recordtablemodel.o
+debug/moc_databaseworker.o
+debug/moc_importdialog.o
+debug/moc_mainwindow.o
+debug/moc_recordeditdialog.o
+debug/moc_recordtablemodel.o

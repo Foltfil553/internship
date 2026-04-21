@@ -1,0 +1,11 @@
+release/databaseworker.o
+release/importdialog.o
+release/main.o
+release/mainwindow.o
+release/recordeditdialog.o
+release/recordtablemodel.o
+release/moc_databaseworker.o
+release/moc_importdialog.o
+release/moc_mainwindow.o
+release/moc_recordeditdialog.o
+release/moc_recordtablemodel.o
